@@ -2,7 +2,19 @@
   "permissions": {
     "allow": [
       "PowerShell(node --version)",
-      "PowerShell(npm --version)"
+      "PowerShell(npm --version)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"/: %{http_code}\\\\n\" http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"/entrantes: %{http_code}\\\\n\" http://localhost:3000/entrantes)",
+      "Bash(curl -s -o /dev/null -w \"/primeros: %{http_code}\\\\n\" http://localhost:3000/primeros)",
+      "Bash(curl -s -o /dev/null -w \"/postres: %{http_code}\\\\n\" http://localhost:3000/postres)",
+      "Bash(curl -s -o /dev/null -w \"/inventado: %{http_code}\\\\n\" http://localhost:3000/inventado)",
+      "Bash(curl -s http://localhost:3000/entrantes)",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(kill %1)",
+      "Bash(kill 1171)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3000/)"
     ]
   }
 }
